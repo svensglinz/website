@@ -35,7 +35,11 @@
   </ul>
 </nav>
 {{- else }}
-{{- range .RegularPages.ByTitle }}
+{{- $pages := .RegularPages.ByTitle }}
+{{- if eq .RelPermalink "/teaching/compsys/" }}
+{{- $pages = .RegularPages.ByParam "week" }}
+{{- end }}
+{{- range $pages }}
 <article class="post-entry">
   <header class="entry-header">
     <h2 class="entry-hint-parent">{{ .Title }}</h2>
