@@ -29,7 +29,12 @@ Computer Science @ ETH Zürich · Economics @ HSG
 
 ## Experience
 
-**Teaching Assistant — Computer Systems** — ETH Zürich · Zürich, CH \
+**Junior System Engineer** — Swiss National Bank · Zürich, CH \
+*From Feb 2027*
+
+--- 
+
+**Teaching Assistant — Computer Systems / Systems Programming and Computer Architecture** — ETH Zürich · Zürich, CH \
 *From Sep 2026*
 
 - Lead weekly exercise sessions and grade coursework for the bachelor's course Computer Systems.
