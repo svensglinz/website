@@ -1,6 +1,6 @@
 ---
-Title: Week 12
-week: 12
+Title: Week 13
+week: 13
 ---
 
-[Exercise Slides Week 12](/files/compsys/compsys-dist-e06.pdf)
+[Exercise Slides Week 13](/files/compsys/compsys-dist-e06.pdf)
